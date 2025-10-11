@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 
-const API = process.env.REACT_APP_API_URL || "http://localhost:8085/api/expense/";
+const API = process.env.REACT_APP_API_URL || "http://localhost:8080/api/expense/";
 
 function Dashboard() {
   const [expenses, setExpenses] = useState([]);
